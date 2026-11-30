@@ -22,3 +22,6 @@ def get_fib():
         "n": n,
         "sequence": sequence
     })
+
+if __name__ == '__main__':
+    app.run(debug=True)
